@@ -1,8 +1,8 @@
 class Wally < Formula
   desc "Rotates your wallpapers, screen by screen, from a small daemon"
   homepage "https://github.com/slashome/wally"
-  url "https://github.com/slashome/wally/releases/download/v0.0.2/wally-v0.0.2-universal-apple-darwin.tar.gz"
-  sha256 "3ed8448c089f3efa35370679826f02e3f089991f3385cd3d4be383aaae4a651b"
+  url "https://github.com/slashome/wally/releases/download/v0.0.3/wally-v0.0.3-universal-apple-darwin.tar.gz"
+  sha256 "440e8b5e79e3821358860888e62e377f99208125c922bd6962fcc02a360844fc"
   license "MIT"
 
   head do

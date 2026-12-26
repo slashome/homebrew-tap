@@ -1,6 +1,6 @@
 cask "wally-app" do
-  version "0.0.2"
-  sha256 "490ae491d2e6b9fe9ecd16feefd59cf8ba24c9c8e9c9617968ff663d25df5113"
+  version "0.0.3"
+  sha256 "b706114053e1f5247108aa9a443df5c135f1865f0157ea8856c18e086a2062d0"
 
   url "https://github.com/slashome/wally/releases/download/v#{version}/Wally-#{version}.zip"
   name "Wally"
